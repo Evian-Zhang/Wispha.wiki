@@ -2,7 +2,7 @@ Wispha is a commandline tool for easily displaying project layout.
 
 Other versions:
 
-* [简体中文](documentation-zh-CN.md)
+* [简体中文](documentation-zh-CN)
 
 To start our documentation, let's introduce some terms.
 
